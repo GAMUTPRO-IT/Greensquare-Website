@@ -257,6 +257,38 @@ footer{background:var(--k);border-top:2px solid var(--l);padding:56px 52px 24px}
   .subpage-tabs{padding:0 16px}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does textile recycling collection work in Singapore?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wash and dry your items, pack them in a clean bag and take them to a Green Square collection bin. No booking is needed. Green Square collects the donations and sorts them for reuse or recycling."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas does Green Square serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Green Square has drop-off points across Singapore. Use the bin finder to search by area, MRT station or postal code and check the opening hours for your chosen location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What items can I put in a Green Square bin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can donate clean, dry clothing, household linen such as towels and sheets, bags, belts and wearable pairs of shoes. Tie each pair together. Please leave out pillows, comforters, soft toys, loose fabric scraps, used undergarments and wet or damaged items."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -433,6 +465,22 @@ footer{background:var(--k);border-top:2px solid var(--l);padding:56px 52px 24px}
     </div>
   </section>
 
+  <section class="sec" id="collection-faq" aria-labelledby="collection-faq-title" style="background:var(--w)">
+    <h2 id="collection-faq-title">Textile recycling in Singapore</h2>
+    <details style="max-width:48rem;padding:1rem 0;border-bottom:1px solid #aaa">
+      <summary style="cursor:pointer;font-weight:700">How does textile recycling collection work in Singapore?</summary>
+      <p style="margin-top:.75rem;line-height:1.6">Wash and dry your items, pack them in a clean bag and take them to a Green Square collection bin. No booking is needed. Green Square collects the donations and sorts them for reuse or recycling.</p>
+    </details>
+    <details style="max-width:48rem;padding:1rem 0;border-bottom:1px solid #aaa">
+      <summary style="cursor:pointer;font-weight:700">Which areas does Green Square serve?</summary>
+      <p style="margin-top:.75rem;line-height:1.6">Green Square has drop-off points across Singapore. Use the <a href="drop-off">bin finder</a> to search by area, MRT station or postal code and check the opening hours for your chosen location.</p>
+    </details>
+    <details style="max-width:48rem;padding:1rem 0;border-bottom:1px solid #aaa">
+      <summary style="cursor:pointer;font-weight:700">What items can I put in a Green Square bin?</summary>
+      <p style="margin-top:.75rem;line-height:1.6">You can donate clean, dry clothing, household linen such as towels and sheets, bags, belts and wearable pairs of shoes. Tie each pair together. Please leave out pillows, comforters, soft toys, loose fabric scraps, used undergarments and wet or damaged items.</p>
+    </details>
+  </section>
+
   <div class="cta-strip">
     <h2 class="cta-ttl rv">Ready? Find a bin near you.</h2>
     <p class="cta-sub rv d1">21 drop-off points across Singapore, near your HDB, MRT, or community centre. No booking required.</p>
@@ -531,3 +579,4 @@ function showWTab(name,btn){
 <script>setTimeout(()=>{const w=document.getElementById('waFloat');if(w){w.style.opacity='1';w.style.transform='scale(1)'}},1500)</script>
 </body>
 </html>
+
