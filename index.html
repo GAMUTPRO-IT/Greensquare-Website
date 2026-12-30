@@ -359,9 +359,14 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:140px;ba
 .ft-socs{display:flex;gap:10px;margin-bottom:32px;position:relative;z-index:1}
 .ft-soc{width:38px;height:38px;border:1px solid rgba(247,249,237,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;color:rgba(247,249,237,.45);transition:all .25s;text-decoration:none}
 .ft-soc:hover{border-color:var(--l);background:var(--l);color:var(--k);transform:translateY(-2px);box-shadow:0 4px 16px rgba(146,205,0,.3)}
-.ft-links{display:flex;gap:14px 28px;flex-wrap:wrap;margin-bottom:36px;position:relative;z-index:1}
+.ft-links{display:flex;align-items:center;gap:14px 28px;flex-wrap:wrap;margin-bottom:36px;position:relative;z-index:1}
 .ft-links a{font-family:var(--B);font-size:11px;font-weight:500;color:rgba(247,249,237,.35);text-decoration:none;text-transform:uppercase;letter-spacing:1px;transition:color .2s;padding:2px 0}
 .ft-links a:hover{color:var(--l)}
+.ft-contact{display:flex;align-items:center;gap:10px}
+.ft-links .ft-admin{position:relative;display:grid;place-items:center;width:44px;height:44px;color:rgba(247,249,237,.48);border-radius:50%}
+.ft-links .ft-admin:is(:hover,:focus-visible){color:var(--l);background:rgba(146,205,0,.08)}
+.ft-admin span{position:absolute;min-width:max-content;bottom:100%;right:0;white-space:nowrap;background:var(--k);color:var(--c);padding:6px 10px;border-radius:6px;visibility:hidden}
+.ft-admin:is(:hover,:focus-visible) span{visibility:visible}
 .ft-bot{display:flex;justify-content:space-between;padding-top:20px;border-top:1px solid rgba(247,249,237,.07);flex-wrap:wrap;gap:8px;position:relative;z-index:1}
 .ft-copy,.ft-made{font-size:11px;color:rgba(247,249,237,.2)}
 .ft-made{color:rgba(247,249,237,.28)}
@@ -1164,8 +1169,16 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:140px;ba
     <a href="what-we-do">What We Do</a><a href="what-we-collect">What We Accept</a>
     <a href="events">Events</a><a href="blog.html">Blog</a>
     <a href="drop-off">Find a Drop-Off</a>
-    <a href="contact">Contact</a>
-    <a href="admin" hidden>Admin Login</a>
+    <div class="ft-contact">
+      <a href="contact">Contact</a>
+      <a href="admin" class="ft-admin" aria-label="Admin Login">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <rect x="4" y="10" width="16" height="12" rx="3"/>
+          <path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/>
+        </svg>
+        <span>Admin Login</span>
+      </a>
+    </div>
   </div>
   <div class="ft-bot">
     <p class="ft-copy">© 2025 GRR Consultant Pte. Ltd. (UEN: 202210672M). All rights reserved.</p>
