@@ -363,10 +363,6 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:140px;ba
 .ft-links a{font-family:var(--B);font-size:11px;font-weight:500;color:rgba(247,249,237,.35);text-decoration:none;text-transform:uppercase;letter-spacing:1px;transition:color .2s;padding:2px 0}
 .ft-links a:hover{color:var(--l)}
 .ft-contact{display:flex;align-items:center;gap:10px}
-.ft-links .ft-admin{position:relative;display:grid;place-items:center;width:44px;height:44px;color:rgba(247,249,237,.48);border-radius:50%}
-.ft-links .ft-admin:is(:hover,:focus-visible){color:var(--l);background:rgba(146,205,0,.08)}
-.ft-admin span{position:absolute;min-width:max-content;bottom:100%;right:0;white-space:nowrap;background:var(--k);color:var(--c);padding:6px 10px;border-radius:6px;visibility:hidden}
-.ft-admin:is(:hover,:focus-visible) span{visibility:visible}
 .ft-bot{display:flex;justify-content:space-between;padding-top:20px;border-top:1px solid rgba(247,249,237,.07);flex-wrap:wrap;gap:8px;position:relative;z-index:1}
 .ft-copy,.ft-made{font-size:11px;color:rgba(247,249,237,.2)}
 .ft-made{color:rgba(247,249,237,.28)}
@@ -1171,13 +1167,6 @@ footer::before{content:'';position:absolute;top:0;left:0;right:0;height:140px;ba
     <a href="drop-off">Find a Drop-Off</a>
     <div class="ft-contact">
       <a href="contact">Contact</a>
-      <a href="admin" class="ft-admin" aria-label="Admin Login">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <rect x="4" y="10" width="16" height="12" rx="3"/>
-          <path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/>
-        </svg>
-        <span>Admin Login</span>
-      </a>
     </div>
   </div>
   <div class="ft-bot">
